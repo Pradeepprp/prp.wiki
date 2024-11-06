@@ -1,6 +1,6 @@
 Welcome to the Pradeep wiki!
 
-The project was initiated by Girish sir where the requirement was to create an AWS architecture diagram which involves a setup that conatins multiple availability sonzes in a VPC in AWS.
+The project was initiated by Girish sir where the requirement was to create an AWS architecture diagram which involves a setup that conatins multiple availability zones in a VPC in AWS.
 
 The AGs contain 1 public and 3 private subnets(API Gateway, Logic, Database)
 
